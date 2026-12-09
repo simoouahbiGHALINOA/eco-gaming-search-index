@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="SQLite-backed search for games, player sessions, and gameplay events.">
+    <title>ECO Gaming Search Index</title>
+    <style>
+      :root { color-scheme: light; font-family: system-ui, sans-serif; color: #172033; background: #f3f6fb; }
+      body { max-width: 860px; margin: 3rem auto; padding: 0 1.25rem; line-height: 1.65; }
+      main { padding: 2rem; background: white; border: 1px solid #dce4ef; border-radius: 1rem; }
+      h1, h2 { line-height: 1.2; }
+      code { padding: .12rem .35rem; background: #edf2f8; border-radius: .25rem; }
+      pre { overflow-x: auto; padding: 1rem; background: #101a2b; color: #eef4ff; border-radius: .5rem; }
+      a { color: #1459b8; }
+    </style>
+  </head>
+  <body>
+    <main>
+      <h1>ECO Gaming Search Index</h1>
+      <p>Local, persistent search for game catalogs, player sessions, and gameplay events, backed by SQLite.</p>
+      <h2>Weighted search</h2>
+      <p>Terms are case-insensitive. Game titles, player names, and event types score 10 points per occurrence, descriptions 3, and contextual metadata 5. Results include entity type and stable ID.</p>
+      <pre><code>python -m eco_gaming_search_index --db games.sqlite3 add-game --id game-01 --title "Moon Harbor" --genre adventure --platform PC
+python -m eco_gaming_search_index --db games.sqlite3 search harbor</code></pre>
+      <h2>Features</h2>
+      <ul>
+        <li>Persistent game, session, and gameplay-event records with relational integrity.</li>
+        <li>SQLite inverted-term postings updated transactionally with each record.</li>
+        <li>Validated session states, release years, timestamps, relationships, and query bounds.</li>
+        <li>Python API and JSON command-line interface; no external runtime dependencies.</li>
+      </ul>
+      <p><a href="architecture.md">Architecture details</a> · <a href="https://github.com/simoouahbiGHALINOA/eco-gaming-search-index">Source repository</a></p>
+    </main>
+  </body>
+</html>

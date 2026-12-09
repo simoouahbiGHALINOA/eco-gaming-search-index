@@ -15,5 +15,11 @@ jobs:
       - run: python -m pip install setuptools ruff '.[dev]'
       - run: ruff check .
       - run: python -m unittest discover -s tests -v
-      - run: python -m pip wheel --no-deps --no-build-isolation . -w dist
-      - run: python -m eco_gaming_search_index
+      - run: python -m compileall -q src tests
+      - run: python -m pip wheel --no-deps . -w dist
+      - run: |
+          python -m eco_gaming_search_index --db ci-gaming.sqlite3 add-game --id ci-game --title "CI moon harbor" --genre adventure --platform PC
+          python -m eco_gaming_search_index --db ci-gaming.sqlite3 add-session --id ci-session --game-id ci-game --player CIPlayer
+          python -m eco_gaming_search_index --db ci-gaming.sqlite3 add-event --id ci-event --session-id ci-session --type "match-finished" --details "moon harbor"
+          python -m eco_gaming_search_index --db ci-gaming.sqlite3 search harbor
+          rm -f ci-gaming.sqlite3

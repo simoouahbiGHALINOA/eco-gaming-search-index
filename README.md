@@ -73,3 +73,15 @@ for related projects and shared tooling.
 [Repository](https://github.com/simoouahbiGHALINOA/eco-gaming-search-index) | [README](https://github.com/simoouahbiGHALINOA/eco-gaming-search-index#readme) | [License](https://github.com/simoouahbiGHALINOA/eco-gaming-search-index/blob/main/LICENSE.md)
 
 </div>
+
+<!-- ECO-SYS PROFILE START -->
+## 🌿 Project and live website
+
+**Gaming Search Index** - SQLite search for games, player sessions, and gameplay events with validation and weighted Python search.
+
+🔗 **Website:** [https://simoouahbighalinoa.github.io/eco-gaming-search-index/](https://simoouahbighalinoa.github.io/eco-gaming-search-index/)
+
+🌍 This repository is part of ECO-SYS. Developers, researchers, educators, and community members are invited to explore the project, share feedback, improve documentation, and propose practical changes through issues and pull requests.
+
+✨ **Guiding values:** Open collaboration | clear documentation | reliable, useful software.
+<!-- ECO-SYS PROFILE END -->

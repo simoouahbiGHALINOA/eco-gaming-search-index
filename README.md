@@ -75,13 +75,13 @@ for related projects and shared tooling.
 </div>
 
 <!-- ECO-SYS PROFILE START -->
-## 🌊 🚢 🔎 📚 🧰 🍋 🦖 Gaming Search Index
+## 🌊 Gaming Search Index
 
-**About:** SQLite search for games, player sessions, and gameplay events with validation and weighted Python search.
+**About 🚢:** SQLite search for games, player sessions, and gameplay events 🔎 with validation and weighted Python search. | ECO-SYS
 
-🔗 **Website:** [https://simoouahbighalinoa.github.io/eco-gaming-search-index/](https://simoouahbighalinoa.github.io/eco-gaming-search-index/)
+📚 **Website:** [https://simoouahbighalinoa.github.io/eco-gaming-search-index/](https://simoouahbighalinoa.github.io/eco-gaming-search-index/)
 
-💻 **Contribute:** Developers, researchers, educators, and community members are invited to explore, share feedback, improve documentation, and propose practical changes through issues and pull requests.
+**Contribute 🧰:** Developers, researchers, educators, and community members are invited to explore, share feedback, improve documentation, and propose practical changes through issues and pull requests. 🍋
 
-✨ **Guiding values:** Open collaboration | clear documentation | reliable, useful software.
+🦖 **Guiding values:** Open collaboration | clear documentation | reliable, useful software.
 <!-- ECO-SYS PROFILE END -->
